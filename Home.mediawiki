@@ -1,0 +1,33 @@
+<!---
+<style>
+</style>
+--->
+
+{|
+| style="width:280px; text-align:center; white-space:nowrap; color:#000;" |
+<div style="font-size:162%; border:none; margin:0; padding:.1em; color:#000;">'''Welcome to the src wiki!'''</div>
+{|
+| style="width:280px; text-align:center; white-space:nowrap; color:#000;" |
+<div style="font-size:162%; border:none; margin:0; padding:.1em; color:#000;">Welcome to [[Wikipedia]],</div>
+| style="width:280px; text-align:center; white-space:nowrap; color:#000;" |
+<div style="font-size:162%; border:none; margin:0; padding:.1em; color:#000;">Welcome to [[Wikipedia]],</div>
+|}
+|}
+
+{| class="wikitable" border="1" cellpadding="2"
+|-
+! colspan="3" border="1" cellpadding="2" | Column 3
+|-
+| rowspan="2" | A
+| colspan="2" style="text-align: center;" | B
+|-
+| C <!-- column 1 occupied by cell A -->
+| D
+|-
+| E
+| rowspan="2" colspan="2" style="text-align: center;" |F
+|-
+| G <!-- column 2+3 occupied by cell F -->
+|-
+| colspan="3" style="text-align: center;" | H
+|}
